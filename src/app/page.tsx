@@ -2,8 +2,8 @@
 
 import React from "react";
 import StarField from "@/components/StarField";
+import CosmicCore from "@/components/CosmicCore";
 import { Button } from "@/components/ui/button";
-import { Badge } from "lucide-react";
 import { motion } from "framer-motion";
 
 export default function Home() {
@@ -80,37 +80,14 @@ export default function Home() {
           </Button>
         </motion.div>
 
-        {/* Floating UI Elements */}
+        {/* Interactive 3D Core */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1.5, delay: 1 }}
-          className="mt-24 w-full max-w-5xl aspect-video rounded-xl border border-white/10 bg-black/40 backdrop-blur-sm relative overflow-hidden group"
+          className="mt-16 w-full max-w-4xl"
         >
-          <div className="absolute inset-0 bg-gradient-to-tr from-indigo-500/10 to-purple-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
-
-          {/* Fake UI Grid */}
-          <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
-          <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
-
-          <div className="grid grid-cols-4 h-full divide-x divide-white/5">
-            <div className="p-6 flex flex-col justify-between">
-              <div className="h-2 w-20 bg-white/10 rounded"></div>
-              <div className="space-y-4">
-                <div className="h-24 rounded-lg border border-white/5 bg-white/5"></div>
-                <div className="h-24 rounded-lg border border-white/5 bg-white/5"></div>
-              </div>
-            </div>
-            <div className="col-span-2 p-6 flex items-center justify-center relative">
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(120,119,198,0.1),transparent_50%)]"></div>
-              <span className="font-mono text-xs text-indigo-400 tracking-[0.2em] animate-pulse">AWAITING INPUT...</span>
-            </div>
-            <div className="p-6">
-              <div className="h-full rounded-lg border border-white/5 bg-white/5 relative overflow-hidden">
-                <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-indigo-500 to-purple-500"></div>
-              </div>
-            </div>
-          </div>
+          <CosmicCore />
         </motion.div>
 
       </div>
